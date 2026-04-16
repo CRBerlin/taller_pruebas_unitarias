@@ -7,7 +7,7 @@ import { Injectable } from '@angular/core';
 export class Suma {
 
   metodoSuma(a: number, b: number): number {
-    return a * b;
+    return a + b;
   }
 
 }
